@@ -33,3 +33,14 @@ def endpreis(positionen: list[tuple[Decimal, int]], gutschein: str | None = None
     summe = zwischensumme(positionen)
     rabatt = summe * gutschein_rabatt(gutschein)
     return summe - rabatt
+
+
+VERSANDKOSTEN = Decimal("4.90")
+VERSANDFREI_AB = Decimal("50.00")
+
+
+def versandkosten(warenwert: Decimal) -> Decimal:
+    """Versandkosten: ab 50 EUR Warenwert versandkostenfrei."""
+    if warenwert >= VERSANDFREI_AB:
+        return Decimal("0.00")
+    return VERSANDKOSTEN
