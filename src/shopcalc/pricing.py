@@ -40,7 +40,7 @@ VERSANDFREI_AB = Decimal("50.00")
 
 
 def versandkosten(warenwert: Decimal) -> Decimal:
-    """Versandkosten: ab 50 EUR Warenwert versandkostenfrie."""
+    """Versandkosten: ab 50 EUR Warenwert versandkostenfrei."""
     if warenwert >= VERSANDFREI_AB:
         return Decimal("0.00")
     return VERSANDKOSTEN
