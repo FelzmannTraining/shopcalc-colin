@@ -28,3 +28,8 @@ def test_kein_gutschein():
 def test_endpreis_mit_willkommen10():
     positionen = [(Decimal("50.00"), 1)]
     assert endpreis(positionen, "WILLKOMMEN10") == Decimal("45.00")
+
+
+def test_endpreis_mit_sommer15():
+    positionen = [(Decimal("20.00"), 2)]
+    assert endpreis(positionen, "SOMMER15") == Decimal("34.00")
