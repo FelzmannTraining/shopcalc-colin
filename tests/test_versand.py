@@ -9,3 +9,7 @@ def test_unter_grenze_kostet_versand():
 
 def test_ueber_grenze_versandkostenfrei():
     assert versandkosten(Decimal("80.00")) == Decimal("0.00")
+
+
+def test_genau_an_der_grenze_versandkostenfrei():
+    assert versandkosten(Decimal("50.00")) == Decimal("0.00")
