@@ -33,3 +33,8 @@ def test_endpreis_mit_willkommen10():
 def test_endpreis_mit_sommer15():
     positionen = [(Decimal("20.00"), 2)]
     assert endpreis(positionen, "SOMMER15") == Decimal("34.00")
+
+
+def test_endpreis_wird_auf_cent_gerundet():
+    positionen = [(Decimal("19.99"), 1)]
+    assert endpreis(positionen, "WILLKOMMEN10") == Decimal("17.99")

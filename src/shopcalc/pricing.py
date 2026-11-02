@@ -32,4 +32,4 @@ def endpreis(positionen: list[tuple[Decimal, int]], gutschein: str | None = None
     """Endpreis nach Gutscheinrabatt."""
     summe = zwischensumme(positionen)
     rabatt = summe * gutschein_rabatt(gutschein)
-    return summe - rabatt
+    return runden(summe - rabatt)
