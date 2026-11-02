@@ -1,0 +1,16 @@
+name: Funktion vorschlagen
+description: Eine neue Rabattregel oder Funktion vorschlagen.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: wunsch
+    attributes:
+      label: Was soll shopcalc können?
+    validations:
+      required: true
+  - type: textarea
+    id: beispiel
+    attributes:
+      label: Beispiel
+      description: Ein konkreter Warenkorb mit erwartetem Ergebnis.

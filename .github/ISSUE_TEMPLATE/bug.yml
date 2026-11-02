@@ -1,0 +1,23 @@
+name: Fehler melden
+description: Etwas rechnet falsch oder funktioniert nicht.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: beschreibung
+    attributes:
+      label: Was passiert?
+      description: Was haben Sie eingegeben, was kam heraus?
+    validations:
+      required: true
+  - type: textarea
+    id: erwartet
+    attributes:
+      label: Was wäre richtig gewesen?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: z. B. 1.0.0
