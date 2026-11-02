@@ -43,3 +43,14 @@ def stammkunden_rabatt(betrag: Decimal, ist_stammkunde: bool) -> Decimal:
     if not ist_stammkunde:
         return Decimal("0.00")
     return runden(betrag * STAMMKUNDEN_RABATT)
+
+
+MENGENRABATT_AB = 10
+MENGENRABATT = Decimal("0.05")
+
+
+def mengenrabatt(preis: Decimal, menge: int) -> Decimal:
+    """5 % Rabatt auf eine Position ab 10 Stück."""
+    if menge < MENGENRABATT_AB:
+        return Decimal("0.00")
+    return runden(preis * menge * MENGENRABATT)
