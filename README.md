@@ -34,3 +34,7 @@ shopcalc 19.99x2 5.00 --gutschein WILLKOMMEN10
 | `loesung/*` | Musterlösung zum Vergleich mit `git diff` |
 | `stand/*` | Sauberer Zwischenstand, falls etwas schiefgegangen ist |
 | `release/1.0` | Ausgelieferte Version 1.0, nimmt Hotfixes auf |
+
+## Versandkosten
+
+Ab 50 EUR Warenwert ist der Versand kostenlos, darunter kostet er 4,90 EUR.
