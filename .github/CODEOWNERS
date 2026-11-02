@@ -1,0 +1,4 @@
+# Wer muss Änderungen reviewen? Gilt für alle Dateien im Repo.
+# Ersetzen: eigener GitHub-Login und Login des Review-Partners oder Trainers.
+# Wichtig: Nur sich selbst einzutragen reicht nicht, eigene PRs kann man nicht approven.
+* @EIGENER-LOGIN @PARTNER-ODER-TRAINER-LOGIN
