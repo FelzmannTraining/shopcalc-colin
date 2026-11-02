@@ -25,7 +25,7 @@ def gutschein_rabatt(code: str | None) -> Decimal:
     """Rabattsatz eines Gutscheincodes, 0 bei unbekanntem oder fehlendem Code."""
     if code is None:
         return Decimal("0")
-    return GUTSCHEINE.get(code, Decimal("0"))
+    return GUTSCHEINE.get(code.strip().upper(), Decimal("0"))
 
 
 def endpreis(positionen: list[tuple[Decimal, int]], gutschein: str | None = None) -> Decimal:
