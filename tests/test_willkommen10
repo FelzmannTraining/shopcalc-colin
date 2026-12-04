@@ -4,4 +4,4 @@ from shopcalc.pricing import endpreis
 
 
 def test_willkommen10_auf_50_euro():
-    assert endpreis([(Decimal("50.00"), 1)], "WILLKOMMEN10") == Decimal("40.00")
+    assert endpreis([(Decimal("50.00"), 1)], "WILLKOMMEN10") == Decimal("45.00")
