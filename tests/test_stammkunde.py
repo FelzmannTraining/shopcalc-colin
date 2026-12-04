@@ -1,6 +1,5 @@
 from decimal import Decimal
 
-
 from shopcalc.pricing import stammkunden_rabatt
 
 
