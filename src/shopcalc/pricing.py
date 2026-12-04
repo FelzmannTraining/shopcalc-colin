@@ -34,7 +34,10 @@ def endpreis(positionen: list[tuple[Decimal, int]], gutschein: str | None = None
     rabatt = summe * gutschein_rabatt(gutschein)
     return summe - rabatt
 
+
 STAMMKUNDEN_RABATT = Decimal("0.03")
+
+
 def stammkunden_rabatt(betrag: Decimal, ist_stammkunde: bool) -> Decimal:
     """Stammkunden erhalten 3 % Rabatt auf den Betrag."""
     if not ist_stammkunde:
